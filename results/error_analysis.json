@@ -1,0 +1,112 @@
+[
+  {
+    "query_id": "1",
+    "query": "0-dimensional biomaterials show inductive properties.",
+    "expected_doc_ids": [
+      "31715818"
+    ],
+    "in_stage1_top50": false,
+    "bm25_top1": "Geometry, epistasis, and developmental patterning.",
+    "multistage_top1": "Epithelial and mesenchymal subpopulations within normal basal breast cell lines exhibit distinct stem cell/progenitor properties.",
+    "note": "Kegagalan Recall Stage 1 (BM25 tidak menjaring dokumen target di Top-50 karena vocabulary mismatch)"
+  },
+  {
+    "query_id": "1049",
+    "query": "Ribosomopathies have a low degree of cell and tissue specific pathology.",
+    "expected_doc_ids": [
+      "12486491"
+    ],
+    "in_stage1_top50": false,
+    "bm25_top1": "Growth control and ribosomopathies.",
+    "multistage_top1": "Review article",
+    "note": "Kegagalan Recall Stage 1 (BM25 tidak menjaring dokumen target di Top-50 karena vocabulary mismatch)"
+  },
+  {
+    "query_id": "1088",
+    "query": "Silencing of Bcl2 is important for the maintenance and progression of tumors.",
+    "expected_doc_ids": [
+      "37549932"
+    ],
+    "in_stage1_top50": false,
+    "bm25_top1": "Suppression of intestinal neoplasia by deletion of Dnmt3b",
+    "multistage_top1": "Suppression of intestinal neoplasia by deletion of Dnmt3b",
+    "note": "Kegagalan Recall Stage 1 (BM25 tidak menjaring dokumen target di Top-50 karena vocabulary mismatch)"
+  },
+  {
+    "query_id": "1110",
+    "query": "Suboptimal nutrition is not predictive of chronic disease",
+    "expected_doc_ids": [
+      "13770184"
+    ],
+    "in_stage1_top50": false,
+    "bm25_top1": "A comparison of cancer screening practices in cancer survivors and in the general population: the Korean national health and nutrition examination survey (KNHANES) 2001\u20132007",
+    "multistage_top1": "Susceptibility to exacerbation in chronic obstructive pulmonary disease.",
+    "note": "Kegagalan Recall Stage 1 (BM25 tidak menjaring dokumen target di Top-50 karena vocabulary mismatch)"
+  },
+  {
+    "query_id": "1175",
+    "query": "The PPR MDA5 has two N-terminal CARD domains.",
+    "expected_doc_ids": [
+      "31272411"
+    ],
+    "in_stage1_top50": true,
+    "bm25_top1": "PTH Signaling in Osteoprogenitors Is Essential for B-Lymphocyte Differentiation and Mobilization.",
+    "multistage_top1": "Purification and structural characterization of bovine cathelicidins, precursors of antimicrobial peptides.",
+    "note": "Kegagalan Reranking Stage 2 (dokumen target masuk Top-50 BM25, tetapi tergeser keluar Top-10 oleh Cross-Encoder)"
+  },
+  {
+    "query_id": "1179",
+    "query": "The PRR MDA5 has a central DExD/H RNA helices domain.",
+    "expected_doc_ids": [
+      "31272411"
+    ],
+    "in_stage1_top50": true,
+    "bm25_top1": "Loss of DExD/H box RNA helicase LGP2 manifests disparate antiviral responses.",
+    "multistage_top1": "Loss of DExD/H box RNA helicase LGP2 manifests disparate antiviral responses.",
+    "note": "Kegagalan Reranking Stage 2 (dokumen target masuk Top-50 BM25, tetapi tergeser keluar Top-10 oleh Cross-Encoder)"
+  },
+  {
+    "query_id": "1191",
+    "query": "The amount of publicly available DNA data doubles every 10 years.",
+    "expected_doc_ids": [
+      "30655442"
+    ],
+    "in_stage1_top50": false,
+    "bm25_top1": "The effect of mass screening on incidence and mortality of squamous and adenocarcinoma of cervix uteri.",
+    "multistage_top1": "Clinical human papillomavirus detection forecasts cervical cancer risk in women over 18 years of follow-up.",
+    "note": "Kegagalan Recall Stage 1 (BM25 tidak menjaring dokumen target di Top-50 karena vocabulary mismatch)"
+  },
+  {
+    "query_id": "1196",
+    "query": "The availability of safe places to study is effective at decreasing homelessness.",
+    "expected_doc_ids": [
+      "25649714"
+    ],
+    "in_stage1_top50": false,
+    "bm25_top1": "From youth to adult homelessness",
+    "multistage_top1": "From youth to adult homelessness",
+    "note": "Kegagalan Recall Stage 1 (BM25 tidak menjaring dokumen target di Top-50 karena vocabulary mismatch)"
+  },
+  {
+    "query_id": "1197",
+    "query": "The availability of safe places to study is not effective at decreasing homelessness.",
+    "expected_doc_ids": [
+      "25649714"
+    ],
+    "in_stage1_top50": false,
+    "bm25_top1": "From youth to adult homelessness",
+    "multistage_top1": "From youth to adult homelessness",
+    "note": "Kegagalan Recall Stage 1 (BM25 tidak menjaring dokumen target di Top-50 karena vocabulary mismatch)"
+  },
+  {
+    "query_id": "1199",
+    "query": "The benefits of colchicine were achieved with effective widespread use of secondary prevention strategies such as high-dose statins.",
+    "expected_doc_ids": [
+      "16760369"
+    ],
+    "in_stage1_top50": false,
+    "bm25_top1": "Statins in the primary prevention of cardiovascular disease",
+    "multistage_top1": "Statins in the primary prevention of cardiovascular disease",
+    "note": "Kegagalan Recall Stage 1 (BM25 tidak menjaring dokumen target di Top-50 karena vocabulary mismatch)"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "total_queries": 300,
+  "device": "cuda",
+  "win_multistage": 62,
+  "tie": 190,
+  "loss_bm25_better": 48,
+  "peak_python_ram_mb": 85.17,
+  "peak_gpu_vram_mb": 367.15
+}

@@ -1,0 +1,22 @@
+{
+  "nDCG@10": {
+    "t_statistic": 2.0452000564139756,
+    "p_value": 0.04171025135077353,
+    "significant_at_0_05": true
+  },
+  "MAP@10": {
+    "t_statistic": 1.9625649628644122,
+    "p_value": 0.050623795635223415,
+    "significant_at_0_05": false
+  },
+  "MRR@10": {
+    "t_statistic": 2.1569079472321806,
+    "p_value": 0.031809646759051506,
+    "significant_at_0_05": true
+  },
+  "P@10": {
+    "t_statistic": 1.8647954251982921,
+    "p_value": 0.06318964441695314,
+    "significant_at_0_05": false
+  }
+}
